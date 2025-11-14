@@ -10,7 +10,7 @@ class CustomerDB(Base):
     name:Mapped[str]= mapped_column(String(100), nullable = False)
     email:Mapped[str]=mapped_column(unique=True,nullable = False)
     customer_id:Mapped[str]=mapped_column(unique=True,nullable = False)
-    customer_scine:Mapped[int]=mapped_column(Integer,nuallable=False)
+    customer_since:Mapped[int]=mapped_column(Integer,nuallable=False)
     Orders:Mapped[list["OrderDB"]]= relationship(back_populates="owner", cascade="all, delete-orphan")
 
 class OrderDB(Base):
