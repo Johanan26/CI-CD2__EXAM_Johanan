@@ -24,7 +24,7 @@ class CustomerUpdate(BaseModel):
 
 class CustomerRead(BaseModel):
     model_config = ConfigDict(from_attributes=True)
-    id:int
+    customer_id:CustomerIdStr
     name:NameStr
     email:EmailStr
     customer_since: Customer_sinceInt
@@ -36,7 +36,7 @@ class OrderCreate(BaseModel):
 
 class OrderRead(BaseModel):
     model_config= ConfigDict(from_attributes=True)
-    id: OrderIdStr
+    order_id: OrderIdStr
     order_number:Order_numberInt
     total_cents:Total_cents
     owner_id: int
